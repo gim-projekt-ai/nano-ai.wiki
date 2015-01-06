@@ -1,8 +1,8 @@
-# The Logical Language Used To Communicate The AI (TLLUTCTAI)
+# The Logical Language Used To Communicate With The AI (TLLUTCWTAI)
 It was decided to simplify it.
 
 ### Examples
-| English | TLLUTCTAI |
+| English | TLLUTCWTAI |
 |---------|-----------|
 |Flowers are green|flower() be() green()|
 |I eat slowly a red apple|*talker() eat(slow) apple(red)|
