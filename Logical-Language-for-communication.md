@@ -1,5 +1,5 @@
 # The Logical Language Used To Communicate With The AI 
-It was decided to simplify it.
+It was decided to simplify it, although it'll be used only by NLP and curious. NLP is nearly ready and we've already had success with talking to it.
 
 ### Examples
 | English | LL |
