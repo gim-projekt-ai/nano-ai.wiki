@@ -25,4 +25,4 @@ Marks indicate a special meaning
 ### Important Notes
 The NLP is still basic, so questions are sometimes restricted to odd forms, for example:
 
-In sentence `x eats y`, question `how eats x` the answer is `y does`. This occurs due to hard-coded question tags in nanoai-libs/convert_new.
+In sentence `x eats y`, question `how eats x` gives `y does`. This occurs due to hard-coded question tags in nanoai-libs/convert_new.
